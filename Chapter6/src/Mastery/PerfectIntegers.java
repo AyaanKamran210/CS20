@@ -56,8 +56,5 @@ public class PerfectIntegers {
 6 is a perfect number!
 28 is a perfect number!
 
---- Perfect Numbers Up To 100 ---
-6 is a perfect number!
-28 is a perfect number!
 
 */

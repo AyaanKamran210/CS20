@@ -68,11 +68,11 @@ Enter number of pennies: 8
 Total: $1.08
  
  --- Coin Calculator ---
-Enter number of quarters: 500
-Enter number of dimes: 250
-Enter number of nickels: 100
-Enter number of pennies: 50
+Enter number of quarters: 100
+Enter number of dimes: 75
+Enter number of nickels: 50
+Enter number of pennies: 25
 
-Total: $155.50
+Total: $35.25
 
  */
