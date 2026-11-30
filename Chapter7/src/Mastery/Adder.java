@@ -1,3 +1,13 @@
+/*
+ 
+Program: Adder.java
+Date: November 30 2026
+
+Purpose: creates a problem from two randomly selected integers between 0 and 20.
+
+
+*/
+
 package Mastery;
 
 import java.util.Scanner;
@@ -35,3 +45,19 @@ public class Adder {
         input.close();
     }
 }
+
+/* Screen Dump
+
+ 5 + 12 = 17
+8 + 19 = 27
+2 + 15 = 17
+16 + 3 = 19
+20 + 15 = 35
+
+*/
+
+
+
+
+
+
